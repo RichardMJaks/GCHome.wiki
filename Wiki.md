@@ -10,7 +10,7 @@ Richard Miikael Jaks
 * Rühmasisene infovahetus
 * GitHub ja selle Wiki
 * Kodulehe üles laadimine
-* Kõikide osade kokkupanek
+* Kõikide osade kokkupanek (sh koodi kontrollimine ja struktureerimine)
 * Avaleht (HTML, CSS, JS)
 * Üldfailid (Master CSS, Master JS)
 
@@ -22,3 +22,5 @@ Jasper Luik
 Karl Kristofer Haljand
 * Tähtajad ja nendest kinnipidamine
 * About lehekülg
+
+Tegevuste jaotus otsustati oskuste ja tahte põhjal, ülesannete jaotusega oli kogu tiim ükshäälselt nõus. Igaüks täitis kokkulepitud ülesanded ära.
